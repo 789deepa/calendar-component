@@ -1,16 +1,52 @@
-# React + Vite
+# Reflective Calendar
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A wall calendar built with React + Tailwind CSS — designed for people
+who feel overwhelmed. Not another task manager. A daily reflection space.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Wall calendar aesthetic with a motivational hero image
+- Per-day reflection notes (one honest thought per day)
+- Day tagging — Busy / Vacation / Holiday / Free
+- Weekend highlighting + today's date highlighted in amber
+- Month navigation
+- Data persists via localStorage (no backend needed)
+- Fully responsive — desktop and mobile layouts
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React (Vite) · Tailwind CSS
 
-## Expanding the ESLint configuration
+## Run Locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone 
+cd calendar-component
+npm install
+npm run dev
+```
+
+## Deploy (Vercel)
+
+1. Push to GitHub
+2. Import repo in Vercel
+3. Framework preset: Vite
+4. Build command: npm run build
+5. Output directory: dist
+6. Add hero.jpg to /public before pushing
+
+## Live Demo
+[reflective-calendar](https://reflective-calendar.vercel.app/)
+
+## Video Demo
+
+
+
+## Why I Built It This Way
+
+Notes are attached to specific days — not a general list.
+Overwhelmed users don't need another to-do list.
+They need one honest moment of clarity per day.
+
+The hero image sets the emotional tone for the entire month.
+Color tags give meaning to time, not just mark it.
